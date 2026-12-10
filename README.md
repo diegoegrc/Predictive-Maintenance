@@ -104,6 +104,7 @@ The model successfully identified 58 out of 68 actual machine failures in the te
 - `predictive_maintenance.ipynb` — Complete analysis, implementation, visualizations, and conclusions.
 - `README.md` — Project documentation.
 - `.gitignore` — Git exclusion configuration.
+- - `requirements.txt` — Python project dependencies.
 
 ## Getting Started
 
