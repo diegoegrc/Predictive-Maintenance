@@ -151,9 +151,35 @@ The model is intended as a maintenance decision-support tool rather than an auto
 
 ## References
 
-- [AI4I 2020 Predictive Maintenance Dataset](https://doi.org/10.24432/C5HS5C)
-- [UCI Machine Learning Repository](https://archive.ics.uci.edu/)
-- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
+### Dataset
+
+AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020).
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5HS5C
+
+- [Original dataset and documentation](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
+- [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+
+### Associated Research
+
+Matzka, S. (2020). *Explainable Artificial Intelligence for Predictive Maintenance Applications*. International Conference on Artificial Intelligence for Industries.
+
+### Dataset Attribution
+
+The original dataset is licensed under CC BY 4.0.
+
+The data was processed and adapted for this project, including the creation of two engineered features: temperature difference and mechanical power.
+
+### Technical Documentation
+
+- [Python](https://docs.python.org/3/)
+- [Pandas](https://pandas.pydata.org/docs/)
+- [NumPy](https://numpy.org/doc/)
+- [Matplotlib](https://matplotlib.org/stable/)
+- [Seaborn](https://seaborn.pydata.org/)
+- [Scikit-learn](https://scikit-learn.org/stable/)
+- [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/)
+
 
 ## Author
 
